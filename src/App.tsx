@@ -3,7 +3,7 @@ import React, { useEffect, useMemo, useReducer, useRef, useState } from "react";
 import { ShoppingCart, Mic, Search, LogIn, LogOut, User, Plus, Minus, Trash2, CreditCard, Truck } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
-type Category = "Electronics" | "Fashion" | "Home" | "Beauty" | "Books" | "Grocery" | "Sports";
+type Category = "Electronics" | "Fashion" | "Home" | "Beauty" | "Books" | "Grocery" | "Sports" | "Car";
 
 interface Product {
   id: number;
@@ -71,6 +71,7 @@ const sampleProducts: Product[] = [
   { id: 6, title: "Organic Basmati Rice 5kg", price: 1190, category: "Grocery", image: "https://images.unsplash.com/photo-1604335399105-6d9b3e9aaa99?q=80&w=800&auto=format&fit=crop", description: "Premium long-grain, aged 12 months.", rating: 4.7, stock: 30 },
   { id: 7, title: "Fitness Dumbbell 5kg (Pair)", price: 1590, category: "Sports", image: "https://images.unsplash.com/photo-1596357395104-5e29d9a8bf0c?q=80&w=800&auto=format&fit=crop", description: "Neoprene coated, ergonomic grip.", rating: 4.5, stock: 25 },
   { id: 8, title: "4K Smart TV 43\\\"", price: 35990, category: "Electronics", image: "https://images.unsplash.com/photo-1584697964238-2c0b9bd9f6db?q=80&w=800&auto=format&fit=crop", description: "Dolby Vision, HDR10+, Voice remote.", rating: 4.4, stock: 8 },
+  { id: 9, title: "Lamborghini", price: 400000000  , category: "Car", image: "https://images.unsplash.com/photo-1584697964238-2c0b9bd9f6db?q=80&w=800&auto=format&fit=crop", description: " Voice remote.", rating: 4.9, stock: 1099 },
 ];
 
 const currencyFormatter = new Intl.NumberFormat("en-BD", { style: "currency", currency: "BDT", maximumFractionDigits: 0 });
